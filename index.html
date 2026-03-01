@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+<video autoplay muted loop id="bgVideo">
+    <source src="4K 2160p Blue Ambient Waving Lines Motion Background - AA-VFX (720p, h264).mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+</video>
+
+<h1>Student Information Management System</h1>
+
+<div class="container">
+
+    <h3>Add Student</h3>
+
+    <input type="text" id="studentId" placeholder="Student ID">
+    <input type="text" id="fullName" placeholder="Full Name">
+
+    
+    <select id="course">
+        <option value="">Select Course</option>
+        <option>BSIT</option>
+        <option>BSCS</option>
+        <option>BSBA</option>
+        <option>BSED</option>
+    </select>
+
+    <select id="yearLevel">
+        <option value="">Select Year Level</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+    </select>
+
+    <input type="number" id="age" placeholder="Age">
+    <br>
+    <button onclick="addStudent()">Add Student</button>
+
+    <hr>
+
+    <h3>Search Student</h3>
+    <input type="text" id="searchInput" placeholder="Enter ID or Name">
+    <button onclick="searchStudent()">Search</button>
+    <button onclick="displayStudents()">Show All</button>
+
+    <p>Total Students: <span id="studentCount">0</span></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Year</th>
+                <th>Age</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable">
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
